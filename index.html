@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cindy Amalia | Portfolio</title>
+<style>
+:root{--bg:#fbf7f4;--card:#fff;--ink:#2b2230;--muted:#6f6475;--accent:#a8416b;--line:#eaded9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:18px;padding-block:12px;overflow-x:auto}
+a{color:var(--accent);text-decoration:none}
+header{padding:64px 0 40px}
+h1{font:700 clamp(2.4rem,9vw,4rem)/1.1 Georgia,serif}
+h2{font:700 1.7rem Georgia,serif;margin-bottom:20px}
+.role{color:var(--accent);font-weight:600;margin:8px 0 16px}
+header p{max-width:640px;color:var(--muted)}
+.btn{display:inline-block;margin-top:24px;background:var(--accent);color:#fff;padding:12px 22px;border-radius:99px}
+section{padding:40px 0;border-top:1px solid var(--line);scroll-margin-top:50px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card small{color:var(--muted);display:block;margin-bottom:8px}
+ul{padding-left:18px}
+.reel{padding:8px;text-align:center}
+.reel iframe{width:100%;height:520px;border:0;border-radius:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+footer{padding:32px 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#content">Content</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<div class="wrap">
+<header>
+<h1>Cindy Amalia</h1>
+<div class="role">Digital Business Student · Surabaya</div>
+<p>Hands-on experience in live streaming, digital content creation, e-commerce operations, visual branding and editing. Strong communication and teamwork, able to deliver efficiently under tight deadlines.</p>
+<a class="btn" href="mailto:cindyyamaliaa13@gmail.com">Get in touch</a>
+</header>
+
+<section id="content">
+<h2>Instagram Content</h2>
+<div class="grid" id="reels"></div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card"><h3>Live Streaming &amp; Content Intern</h3><small>Gramedia Basuki Rahmat Surabaya · Dec 2025 – Jun 2026</small><ul>
+<li>Hosted live selling sessions on Shopee</li><li>Produced content for Instagram, TikTok and Shopee Video</li><li>Handled pick and pack order fulfillment</li><li>Updated stock and uploaded new products</li></ul></div>
+<div class="card"><h3>Product Content Editing (Freelance)</h3><small>Premori Retail · Feb 2024 – Oct 2024</small><ul>
+<li>Edited hijab product photos for marketing and e-commerce</li><li>Added client brand logos realistically in Photoshop</li><li>Delivered platform-optimized files and handled revisions</li></ul></div>
+<div class="card"><h3>Product Content Creator</h3><small>Premori Retail · Dec 2023 – Feb 2024</small><ul>
+<li>Produced product photos and promo videos for client brands</li><li>Ran studio and lifestyle photoshoots</li><li>Edited with CapCut, VN and Canva</li></ul></div>
+<div class="card"><h3>Education</h3><small>Surabaya State University · Aug 2023 – Present</small><p>Bachelor in Digital Business · GPA 3.54/4.00</p></div>
+<div class="card"><h3>Volunteer &amp; Committee</h3><ul>
+<li>Liaison Officer, Gramedia Science Day 2026</li><li>Medical Division, DBASC 2024</li></ul></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Tools</h2>
+<div class="tags"><span>Digital Marketing Basic</span><span>Live Streaming</span><span>Shopee Operations</span><span>Excel &amp; Google Sheets</span><span>Canva</span><span>CapCut</span><span>VN</span><span>IbisPaint</span><span>Photoshop (basic)</span><span>Microsoft Office</span></div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p><a href="mailto:cindyyamaliaa13@gmail.com">cindyyamaliaa13@gmail.com</a></p>
+<p>Languages: Indonesian (native), English (intermediate)</p>
+</section>
+<footer>© 2026 Cindy Amalia</footer>
+</div>
+<script>
+// Tambah reel baru: masukkan ID dari link instagram.com/reel/ID/
+const ids=["DZ_cNgKTIWE","DXjUZ9ME_4m","DWjFcZBk_L0","DWQ_KUik0Ud","DVa5gxUkraX","DVEC3c9kpX4","DUdE1gbEnXu","DUYJRJnkppp","DT5I7oKEg4_"];
+document.getElementById("reels").innerHTML=ids.map((id,i)=>
+`<div class="card reel"><iframe loading="lazy" title="Instagram reel ${i+1}" src="https://www.instagram.com/reel/${id}/embed" allowfullscreen></iframe><a href="https://www.instagram.com/reel/${id}/" target="_blank" rel="noopener">View on Instagram</a></div>`).join("");
+</script>
+</body>
+</html>
